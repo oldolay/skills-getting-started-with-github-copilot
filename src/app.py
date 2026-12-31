@@ -53,7 +53,7 @@ activities = {
     },
     "Art Club": {
         "description": "Explore drawing, painting, and mixed-media projects",
-        "schedule": " Wednesdays, 3:30 PM - 5:00 PM",
+        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
         "max_participants": 15,
         "participants": []
     },
